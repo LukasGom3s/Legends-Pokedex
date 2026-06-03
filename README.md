@@ -1,48 +1,22 @@
-# Trabalho Prático - Semana 12
+# Trabalho Prático - Semana 14
 
-Nesta atividade, você vai migrar a estrutura de dados que estava dentro do arquivo JavaScript para um arquivo db.json e utilizar o JSON Server como um “backend” simples para o seu projeto. Para este ambiente local de desenvolvimento, utilizamos além do JSONServer, o Node.js. 
+A partir dos dados cadastrados na etapa anterior, vamos trabalhar formas de apresentação que representem de forma clara e interativa as informações do seu projeto. Você poderá usar gráficos (barra, linha, pizza), mapas, calendários ou outras formas de visualização. Seu desafio é entregar uma página Web que organize, processe e exiba os dados de forma compreensível e esteticamente agradável.
+
+Com base nos tipos de projetos escolhidos, podemos propor visualizações que estimulem a interpretação, agrupamento e exibição criativa dos dados, trabalhando tanto a lógica quanto o design das nossas aplicações.
 
 ## Informações Gerais
 
 - Nome: Lucas Gomes Esteves Da Silva
 - Matricula: 927624
 
-## Resumo da Estrutura do Db.json:
-### Coleção "pokemons"
-Catálogo completo dos Pokémon para exibição na interface (lista e detalhes)
-Atributos: id, nome, numero, imagem, tipos, geracao, altura, peso, habilidades, descricaoCurta, descricao e destaque.
-```javascript
-{
-  "id": 1,
-  "nome": "Bulbasaur",
-  "numero": "#001",
-  "imagem": "https://url-da-imagem.png",
-  "tipos": ["Planta","Veneno"],
-  "geracao": "1",
-  "altura": "0.7 m",
-  "peso": "6.9 kg",
-  "habilidades": ["Overgrow"],
-  "descricaoCurta": "Um dócil Pokémon que carrega uma semente de planta em suas costas.",
-  "descricao": "Há uma semente de planta em suas costas desde o dia em que o Pokémon nasceu. A semente cresce lentamente.",
-  "destaque": false
-}
-```
-### Coleção "usuários"
-```javascript
-{
-  "nomeUsuario": "LukasGom3s",
-  "senha": "geane1234",
-  "pokemonsSalvos": [1, 2, 3, 4],
-  "pokemonsFavoritos": [2, 3, 4, 5]
-}
-```
-## Print da página principal (HOME)
+## Funcionalidades Adicionadas
+### Gráfico de Pokemons Por Tipo
+Um gráfico de barras horizontais que contabiliza quantos Pokémon existem de cada tipo no banco de dados.
+![Print Página principal](/public/assets/img/PrintGraficoTipos.png)
 
-![Print Página principal](/public/assets/img/PrintHome.png)
-
-## Print da página de detalhes de uma Pokemon
-
-![Print Página de Detalhes](/public/assets/img/PrintDetalhes.png)
+### Gráfico de Status Base por Pokemon
+Um gráfico do tipo radar que mostra os status base (HP, Ataque, Defesa, Velocidade, etc.) de um Pokémon selecionado pelo o usuário.
+![Print Página de Detalhes](/public/assets/img/PrintGraficoStatusBase.png)
 
 
 
