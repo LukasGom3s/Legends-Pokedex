@@ -1,0 +1,633 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* Versão DESKTOP */
+/*----Cabeçalho----*/
+main {
+    padding: 0;
+}
+
+.header-principal {
+    background-color: #11131A;
+    border-bottom: 4px solid #B71C1C;
+    min-height: 130px;
+}
+
+.logo-container {
+    width: 11.45vw;
+    height: 100%;
+}
+
+.logoSite {
+    max-width: 85%;
+    height: auto;
+    max-height: 90px;
+}
+
+.navegacaoSuperior {
+    padding-left: 2rem;
+    padding-right: 3rem;
+}
+
+.btn-pokedex {
+    background-color: #B71C1C;
+    border-radius: 30px;
+    padding: 12px 35px;
+    font-size: 1.35rem;
+    transition: all 0.3s ease;
+}
+
+.btn-pokedex:hover {
+    background-color: #C94B4B;
+    transform: scale(1.05);
+    color: white;
+}
+
+.container-pesquisa {
+    max-width: 750px;
+    margin: 0 2rem;
+}
+
+.input-pesquisa {
+    background-color: #11131A;
+    border: 2px solid #30363D;
+    border-radius: 30px;
+    padding: 14px 25px;
+    font-size: 1.25rem;
+    transition: all 0.3s ease;
+}
+
+.input-pesquisa:focus {
+    background-color: #161B22;
+    border-color: #30363D;
+    color: white;
+}
+
+.input-pesquisa::placeholder {
+    color: #A0AAB5;
+}
+
+.btn-lupa {
+    margin-left: 1rem;
+}
+
+.btn-lupa img {
+    height: 50px;
+    transition: transform 0.2s ease;
+}
+
+.btn-lupa:hover img {
+    transform: scale(1.15);
+}
+
+.texto-usuario {
+    font-size: 1.35rem;
+}
+
+.btn-sair {
+    background-color: #11131A;
+    border: 2px solid #30363D;
+    border-radius: 30px;
+    padding: 12px 50px;
+    font-size: 1.25rem;
+    transition: all 0.3s ease;
+}
+
+.btn-sair:hover {
+    background-color: #30363D;
+    border-color: #30363D;
+    color: white;
+}
+
+/*----Menu Lateral----*/
+.btn-menu {
+    background-color: #11131A;
+    border-radius: 30px;
+    width: 85%;
+    padding: 10px 0;
+    font-size: 1.45rem;
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: none;
+}
+
+.btn-menu:hover {
+    background-color: #30363D !important;
+    transform: scale(1.05);
+    color: white !important;
+}
+
+aside {
+    background-color: #B71C1C;
+    width: 11.45vw;
+    min-width: 130px;
+    height: calc(100vh - 120px);
+    flex-shrink: 0;
+    position: sticky;
+    top: 120px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+}
+
+/*Concerta aquela barra de rolagem feia*/
+aside::-webkit-scrollbar {
+    width: 8px;
+}
+
+aside::-webkit-scrollbar-track {
+    background: #B71C1C;
+}
+
+aside::-webkit-scrollbar-thumb {
+    background-color: #30363D;
+    border-radius: 10px;
+    border: 2px solid #B71C1C;
+}
+
+.navegacaoLateral>ul {
+    gap: 0.5rem;
+}
+
+/*----Introdução----*/
+.banner-box {
+    background-color: #11131A !important;
+    border: 3px solid #30363D;
+    border-radius: 20px;
+    padding: 2rem;
+}
+
+.banner-img {
+    width: 45%;
+    max-width: 480px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.btn-criar-pokedex {
+    background-color: #B71C1C;
+    border-radius: 15px;
+    padding: 12px 35px;
+    font-size: 1.35rem;
+    line-height: 1.2;
+    transition: all 0.3s ease;
+}
+
+.btn-criar-pokedex:hover {
+    background-color: #C94B4B !important;
+    transform: scale(1.05);
+    color: white !important;
+}
+
+/*----Pokémon Mais Pesquisados----*/
+.card-pokemon-destaque {
+    background-color: #161B22 !important;
+    border: none !important;
+    border-radius: 20px;
+    min-height: 400px;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.card-pokemon-destaque:hover {
+    background-color: #161B22 !important;
+    box-shadow: 0 0 35px 10px rgba(183, 28, 28, 0.85);
+    transform: translateY(-10px);
+}
+
+.pokemon-img-destaque {
+    width: 95%;
+    max-height: 360px;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.card-pokemon-destaque:hover .pokemon-img-destaque {
+    transform: scale(1.12);
+}
+
+.card-pokemon-destaque h4 {
+    margin-top: 30px;
+    font-size: 1.7rem;
+    color: white;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+/*----Lista de Pokemons----*/
+.filtro-lista {
+    background-color: white !important;
+    color: black !important;
+    border-radius: 50px !important;
+    font-weight: 400;
+    padding: 8px 20px 8px 20px !important;
+    min-width: 265px;
+    border: none;
+    cursor: pointer;
+}
+
+.d-flex.justify-content-between.align-items-center.mb-5 h2 {
+    font-size: 2.8rem;
+}
+
+.card-pokemon-lista {
+    background-color: #161B22;
+    border-radius: 20px;
+    min-height: 380px;
+    min-width: 250px;
+    padding: 20px !important;
+    transition: all 0.3s ease;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    cursor: default;
+}
+
+.descricao-card {
+    color: #8b8d91;
+    font-weight: 400;
+    text-align: center;
+}
+
+.card-pokemon-lista:hover {
+    box-shadow: 0 0 25px 5px rgba(183, 28, 28, 0.6);
+    transform: translateY(-5px);
+}
+
+.pokemon-link {
+    display: block;
+    width: 100%;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.pokemon-link:hover {
+    transform: scale(1.05);
+}
+
+.pokemon-img-lista {
+    max-height: 230px;
+    width: 100%;
+    object-fit: contain;
+}
+
+.container-tipos {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.badge-tipo {
+    padding: 4px 0 !important;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 400;
+    width: 100px;
+    text-align: center;
+}
+
+/*Estilos para cadas badges de tipagem dos pokemons*/
+.psiquico {
+    background-color: #ED50A0 !important;
+    color: white;
+}
+
+.metal {
+    background-color: #8BB4B2 !important;
+    color: #111;
+}
+
+.planta {
+    background-color: #7AC74C !important;
+    color: white;
+}
+
+.veneno {
+    background-color: #A33EA1 !important;
+    color: white;
+}
+
+.fogo {
+    background-color: #EE8130 !important;
+    color: white;
+}
+
+.agua {
+    background-color: #6390F0 !important;
+    color: white;
+}
+
+.eletrico {
+    background-color: #F7D02C !important;
+    color: #111;
+}
+
+.fada {
+    background-color: #D685AD !important;
+    color: white;
+}
+
+.normal {
+    background-color: #A8A77A !important;
+    color: white;
+}
+
+.fantasma {
+    background-color: #705746 !important;
+    color: white;
+}
+
+.pedra {
+    background-color: #B6A136 !important;
+    color: white;
+}
+
+.terra {
+    background-color: #E2BF65 !important;
+    color: #111;
+}
+
+.dragao {
+    background-color: #6F35FC !important;
+    color: white;
+}
+
+.sombrio {
+    background-color: #705746 !important;
+    color: white;
+}
+
+.inseto {
+    background-color: #A6B91A !important;
+    color: white;
+}
+
+.voador {
+    background-color: #A98FF3 !important;
+    color: white;
+}
+
+.lutador {
+    background-color: #C22E28 !important;
+    color: white;
+}
+
+.btn-icon-custom {
+    background: none;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    color: white;
+    font-size: 2.2rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-favoritar:hover {
+    color: #FFD700;
+    transform: scale(1.1);
+}
+
+.btn-adicionar:hover {
+    color: #B71C1C;
+    transform: rotate(90deg) scale(1.1);
+}
+
+.card-pokemon-lista span.fs-4 {
+    letter-spacing: 0.5px;
+}
+
+#banner-avisos {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    color: #B71C1C;
+    font-size: 2rem;
+}
+
+#titulo-banner-avisos {
+    margin: 0 !important;
+}
+
+/*----Rodapé----*/
+.footer-pokedex {
+    background-color: #11131A;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+}
+
+.text-red-accent {
+    color: #B71C1C;
+}
+
+.border-secondary {
+    border-color: #30363D !important;
+    border-width: 2px !important;
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #B71C1C;
+}
+
+/*----Cabeçalho Mobile----*/
+.btn-menu-mobile {
+    background-color: #11131A;
+    color: white;
+    border-radius: 20px;
+    padding: 8px 18px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 1px solid #11131A;
+}
+
+.btn-menu-mobile:hover,
+.btn-menu-mobile:focus {
+    background-color: #30363D;
+    color: white;
+    border-color: #A0AAB5;
+}
+
+/*----Versão TABLETS----*/
+@media (max-width: 991px) {
+    .conteudo-principal {
+        width: 100% !important;
+    }
+
+    .logo-container {
+        width: 160px !important;
+        margin-right: auto;
+    }
+
+    .logoSite {
+        width: 100% !important;
+        max-height: none !important;
+        height: auto !important;
+    }
+
+    .navegacaoSuperior {
+        padding-left: 1rem !important;
+        padding-right: 1.5rem !important;
+    }
+
+    .navbar-toggler {
+        margin-left: 20px !important;
+    }
+
+    .banner-box {
+        flex-direction: column !important;
+        text-align: center;
+        padding: 1.2rem;
+    }
+
+    .banner-img {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 1.5rem;
+        border-radius: 12px;
+    }
+
+    .titulo-banner {
+        font-size: 1.8rem !important;
+        text-align: left;
+        color: #B71C1C !important;
+    }
+
+    .texto-banner {
+        font-size: 1rem !important;
+        text-align: left;
+        line-height: 1.5;
+    }
+
+    .carrossel-mobile {
+        flex-wrap: nowrap !important;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 20px;
+        padding-left: 2.5% !important;
+        padding-right: 2.5% !important;
+        justify-content: normal !important;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+    .carrossel-mobile::-webkit-scrollbar {
+        display: none;
+    }
+
+    .carrossel-mobile>.col {
+        flex: 0 0 45% !important;
+        max-width: 45% !important;
+        scroll-snap-align: center;
+    }
+}
+
+/*----Versão Celulares----*/
+@media (max-width: 576px) {
+    .btn-sair {
+        padding: 8px 24px !important;
+        font-size: 1.1rem !important;
+    }
+
+    .texto-usuario {
+        font-size: 1.15rem !important;
+    }
+
+    section {
+        width: 90% !important;
+    }
+
+    section h2 {
+        font-size: 2rem !important;
+        text-align: center;
+    }
+
+    .d-flex.justify-content-between.align-items-center.mb-5 {
+        flex-direction: column;
+        align-items: center !important;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .d-flex.justify-content-between.align-items-center.mb-5 span {
+        font-size: 1.1rem !important;
+    }
+
+    .d-flex.justify-content-between.align-items-center.mb-5 h2 {
+        width: 100%;
+    }
+
+    .carrossel-mobile>.col {
+        flex: 0 0 90% !important;
+        max-width: 90% !important;
+        scroll-snap-align: center;
+    }
+
+    .filtro-lista {
+        min-width: 0 !important;
+        width: 100%;
+        margin-top: 5px;
+        font-size: 0.85rem;
+        padding: 5px 30px 5px 8px !important;
+    }
+
+    .footer-pokedex {
+        min-height: auto !important;
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+        margin-top: 2rem !important;
+    }
+
+    .footer-pokedex .container-fluid {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+
+    .footer-pokedex .pt-5 {
+        padding-top: 1.5rem !important;
+    }
+
+    .footer-pokedex .fs-3 {
+        font-size: 1.15rem !important;
+    }
+
+    .text-red-accent {
+        white-space: nowrap;
+    }
+
+    .footer-pokedex .gap-5 {
+        gap: 1.5rem !important;
+    }
+}

@@ -1,0 +1,676 @@
+{
+    "pokemons": [
+        {
+            "id": 1,
+            "nome": "Bulbasaur",
+            "numero": "#001",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+            "tipos": [
+                "Planta",
+                "Veneno"
+            ],
+            "geracao": "1",
+            "altura": "0.7 m",
+            "peso": "6.9 kg",
+            "habilidades": [
+                "Overgrow"
+            ],
+            "descricaoCurta": "Um dócil Pokémon que carrega uma semente de planta em suas costas.",
+            "descricao": "Há uma semente de planta em suas costas desde o dia em que o Pokémon nasceu. A semente cresce lentamente.",
+            "destaque": false
+        },
+        {
+            "id": 4,
+            "nome": "Charmander",
+            "numero": "#004",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+            "tipos": [
+                "Fogo"
+            ],
+            "geracao": "1",
+            "altura": "0.6 m",
+            "peso": "8.5 kg",
+            "habilidades": [
+                "Blaze"
+            ],
+            "descricaoCurta": "Um pequeno lagarto de fogo com uma chama quente na ponta da cauda.",
+            "descricao": "A chama no final de sua cauda mostra sua força vital. Se ele estiver fraco, a chama também arderá fracamente.",
+            "destaque": false
+        },
+        {
+            "id": 7,
+            "nome": "Squirtle",
+            "numero": "#007",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+            "tipos": [
+                "Água"
+            ],
+            "geracao": "1",
+            "altura": "0.5 m",
+            "peso": "9.0 kg",
+            "habilidades": [
+                "Torrent"
+            ],
+            "descricaoCurta": "Uma ágil tartaruga aquática que atira jatos de água com precisão.",
+            "descricao": "Quando se sente ameaçado, recolhe as pernas para dentro da carapaça e borrifa água pela boca.",
+            "destaque": false
+        },
+        {
+            "id": 25,
+            "nome": "Pikachu",
+            "numero": "#025",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+            "tipos": [
+                "Elétrico"
+            ],
+            "geracao": "1",
+            "altura": "0.4 m",
+            "peso": "6.0 kg",
+            "habilidades": [
+                "Static"
+            ],
+            "descricaoCurta": "Um adorável rato elétrico que sempre acumula energia nas bochechas.",
+            "descricao": "Quando vários desses Pokémon se reúnem, sua eletricidade pode acumular e causar tempestades de raios.",
+            "destaque": false
+        },
+        {
+            "id": 35,
+            "nome": "Clefairy",
+            "numero": "#035",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
+            "tipos": [
+                "Fada"
+            ],
+            "geracao": "1",
+            "altura": "0.6 m",
+            "peso": "7.5 kg",
+            "habilidades": [
+                "Cute Charm"
+            ],
+            "descricaoCurta": "Um místico e encantador Pokémon fada que ama dançar sob a lua cheia.",
+            "descricao": "Diz-se que a felicidade visitará aqueles que virem uma dança de Clefairy sob a lua cheia.",
+            "destaque": false
+        },
+        {
+            "id": 39,
+            "nome": "Jigglypuff",
+            "numero": "#039",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+            "tipos": [
+                "Normal",
+                "Fada"
+            ],
+            "geracao": "1",
+            "altura": "0.5 m",
+            "peso": "5.5 kg",
+            "habilidades": [
+                "Competitive"
+            ],
+            "descricaoCurta": "Um Pokémon em formato de balão muito famoso por suas canções de ninar.",
+            "descricao": "Ao balançar seus grandes olhos redondos, ele canta uma melodia misteriosa e reconfortante que faz os inimigos dormirem.",
+            "destaque": false
+        },
+        {
+            "id": 52,
+            "nome": "Meowth",
+            "numero": "#052",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png",
+            "tipos": [
+                "Normal"
+            ],
+            "geracao": "1",
+            "altura": "0.4 m",
+            "peso": "4.2 kg",
+            "habilidades": [
+                "Pickup"
+            ],
+            "descricaoCurta": "Um astuto gato noturno fascinado por moedas e objetos brilhantes.",
+            "descricao": "Adora objetos redondos e brilhantes. Ele vaga pelas ruas à noite procurando por moedas perdidas.",
+            "destaque": false
+        },
+        {
+            "id": 54,
+            "nome": "Psyduck",
+            "numero": "#054",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png",
+            "tipos": [
+                "Água"
+            ],
+            "geracao": "1",
+            "altura": "0.8 m",
+            "peso": "19.6 kg",
+            "habilidades": [
+                "Damp"
+            ],
+            "descricaoCurta": "Um pato que desperta grande poder psíquico ao sentir dor de cabeça.",
+            "descricao": "Sempre sofre de dores de cabeça. Quando essa dor se intensifica, ele começa a usar poderes psíquicos misteriosos.",
+            "destaque": false
+        },
+        {
+            "id": 63,
+            "nome": "Abra",
+            "numero": "#063",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/63.png",
+            "tipos": [
+                "Psíquico"
+            ],
+            "geracao": "1",
+            "altura": "0.9 m",
+            "peso": "19.5 kg",
+            "habilidades": [
+                "Synchronize"
+            ],
+            "descricaoCurta": "Um Pokémon com fortes poderes mentais que dorme 18 horas por dia.",
+            "descricao": "Dorme cerca de 18 horas por dia. Mesmo dormindo, ele pode detectar o perigo e se teletransportar para longe.",
+            "destaque": false
+        },
+        {
+            "id": 92,
+            "nome": "Gastly",
+            "numero": "#092",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+            "tipos": [
+                "Fantasma",
+                "Veneno"
+            ],
+            "geracao": "1",
+            "altura": "1.3 m",
+            "peso": "0.1 kg",
+            "habilidades": [
+                "Levitate"
+            ],
+            "descricaoCurta": "Uma entidade fantasmagórica formada quase inteiramente por gás venenoso.",
+            "descricao": "Seu corpo é feito de gás venenoso. Ele pode envolver um oponente de qualquer tamanho e deixá-lo inconsciente.",
+            "destaque": false
+        },
+        {
+            "id": 95,
+            "nome": "Onix",
+            "numero": "#095",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+            "tipos": [
+                "Pedra",
+                "Terra"
+            ],
+            "geracao": "1",
+            "altura": "8.8 m",
+            "peso": "210.0 kg",
+            "habilidades": [
+                "Rock Head"
+            ],
+            "descricaoCurta": "Uma colossal serpente terrestre feita de pedras extremamente resistentes.",
+            "descricao": "Ao cavar no solo, ele absorve muitos objetos duros. Isso torna seu corpo extremamente resistente.",
+            "destaque": false
+        },
+        {
+            "id": 385,
+            "nome": "Jirachi",
+            "numero": "#385",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/385.png",
+            "tipos": [
+                "Metal",
+                "Psíquico"
+            ],
+            "geracao": "3",
+            "altura": "0.3 m",
+            "peso": "1.1 kg",
+            "habilidades": [
+                "Serene Grace"
+            ],
+            "descricaoCurta": "Um Pokémon Mítico conhecido por conceder os desejos de quem o desperta.",
+            "descricao": "Diz-se que Jirachi realiza qualquer desejo que esteja escrito em bilhetes e preso à sua cabeça quando acorda.",
+            "destaque": true
+        },
+        {
+            "id": 152,
+            "nome": "Chikorita",
+            "numero": "#152",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/152.png",
+            "tipos": [
+                "Planta"
+            ],
+            "geracao": "2",
+            "altura": "0.9 m",
+            "peso": "6.4 kg",
+            "habilidades": [
+                "Overgrow"
+            ],
+            "descricaoCurta": "Um dócil Pokémon que emana uma doce fragrância calmante da sua folha.",
+            "descricao": "A folha em sua cabeça emana uma doce fragrância que acalma os nervos de quem a cheira.",
+            "destaque": false
+        },
+        {
+            "id": 155,
+            "nome": "Cyndaquil",
+            "numero": "#155",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
+            "tipos": [
+                "Fogo"
+            ],
+            "geracao": "2",
+            "altura": "0.5 m",
+            "peso": "7.9 kg",
+            "habilidades": [
+                "Blaze"
+            ],
+            "descricaoCurta": "Um tímido Pokémon rato de fogo que acende chamas para se proteger.",
+            "descricao": "É tímido e sempre se enrola em uma bola. Se for atacado, ele acende as chamas em suas costas para se proteger.",
+            "destaque": false
+        },
+        {
+            "id": 158,
+            "nome": "Totodile",
+            "numero": "#158",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
+            "tipos": [
+                "Água"
+            ],
+            "geracao": "2",
+            "altura": "0.6 m",
+            "peso": "9.5 kg",
+            "habilidades": [
+                "Torrent"
+            ],
+            "descricaoCurta": "Um enérgico crocodilo aquático com mandíbulas incrivelmente fortes.",
+            "descricao": "Apesar de seu corpo pequeno, suas mandíbulas são muito poderosas. Tem o hábito de morder tudo o que vê.",
+            "destaque": true
+        },
+        {
+            "id": 175,
+            "nome": "Togepi",
+            "numero": "#175",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/175.png",
+            "tipos": [
+                "Fada"
+            ],
+            "geracao": "2",
+            "altura": "0.3 m",
+            "peso": "1.5 kg",
+            "habilidades": [
+                "Hustle"
+            ],
+            "descricaoCurta": "Um adorável bebê Pokémon que compartilha energia e felicidade pura.",
+            "descricao": "Como sua energia vem da alegria e compaixão dos outros, este Pokémon espalha felicidade.",
+            "destaque": false
+        },
+        {
+            "id": 252,
+            "nome": "Treecko",
+            "numero": "#252",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/252.png",
+            "tipos": [
+                "Planta"
+            ],
+            "geracao": "3",
+            "altura": "0.5 m",
+            "peso": "5.0 kg",
+            "habilidades": [
+                "Overgrow"
+            ],
+            "descricaoCurta": "Um pequeno lagarto ágil e destemido que vive nas florestas densas.",
+            "descricao": "Tem pequenos ganchos na sola dos pés que permitem escalar paredes verticais e árvores enormes.",
+            "destaque": false
+        },
+        {
+            "id": 255,
+            "nome": "Torchic",
+            "numero": "#255",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/255.png",
+            "tipos": [
+                "Fogo"
+            ],
+            "geracao": "3",
+            "altura": "0.4 m",
+            "peso": "2.5 kg",
+            "habilidades": [
+                "Blaze"
+            ],
+            "descricaoCurta": "Um pequeno e fofo filhote que guarda uma chama muito quente dentro de si.",
+            "descricao": "Um fogo arde dentro de seu corpo. Se você o abraçar, ele será quente como uma bolsa de água quente.",
+            "destaque": false
+        },
+        {
+            "id": 258,
+            "nome": "Mudkip",
+            "numero": "#258",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
+            "tipos": [
+                "Água"
+            ],
+            "geracao": "3",
+            "altura": "0.4 m",
+            "peso": "7.6 kg",
+            "habilidades": [
+                "Torrent"
+            ],
+            "descricaoCurta": "Um simpático anfíbio aquático que usa a barbatana da cabeça como um radar.",
+            "descricao": "A barbatana em sua cabeça atua como um radar, permitindo que sinta movimentos na água.",
+            "destaque": false
+        },
+        {
+            "id": 282,
+            "nome": "Gardevoir",
+            "numero": "#282",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/282.png",
+            "tipos": [
+                "Psíquico",
+                "Fada"
+            ],
+            "geracao": "3",
+            "altura": "1.6 m",
+            "peso": "48.4 kg",
+            "habilidades": [
+                "Synchronize"
+            ],
+            "descricaoCurta": "Um leal e poderoso Pokémon capaz de ver o futuro para proteger seu dono.",
+            "descricao": "Tem o poder de prever o futuro. Se perceber perigo ao seu treinador, liberará toda sua energia psíquica.",
+            "destaque": false
+        },
+        {
+            "id": 448,
+            "nome": "Lucario",
+            "numero": "#448",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+            "tipos": [
+                "Lutador",
+                "Metal"
+            ],
+            "geracao": "4",
+            "altura": "1.2 m",
+            "peso": "54.0 kg",
+            "habilidades": [
+                "Inner Focus"
+            ],
+            "descricaoCurta": "Um orgulhoso lutador com a habilidade de ler a aura de todos os seres.",
+            "descricao": "Ao ler as auras de todas as coisas, pode entender os sentimentos e pensamentos dos outros.",
+            "destaque": false
+        },
+        {
+            "id": 445,
+            "nome": "Garchomp",
+            "numero": "#445",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png",
+            "tipos": [
+                "Dragão",
+                "Terra"
+            ],
+            "geracao": "4",
+            "altura": "1.9 m",
+            "peso": "95.0 kg",
+            "habilidades": [
+                "Sand Veil"
+            ],
+            "descricaoCurta": "Um feroz dragão terrestre que cruza os céus em velocidades sônicas.",
+            "descricao": "Voa a velocidades sônicas. Quando está em pleno ar, suas asas afiadas podem cortar o vento.",
+            "destaque": false
+        },
+        {
+            "id": 571,
+            "nome": "Zoroark",
+            "numero": "#571",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png",
+            "tipos": [
+                "Sombrio"
+            ],
+            "geracao": "5",
+            "altura": "1.6 m",
+            "peso": "81.1 kg",
+            "habilidades": [
+                "Illusion"
+            ],
+            "descricaoCurta": "Um mestre das ilusões que confunde seus inimigos para proteger sua matilha.",
+            "descricao": "Protege a matilha enganando seus oponentes com ilusões que são indistinguíveis da realidade.",
+            "destaque": false
+        },
+        {
+            "id": 609,
+            "nome": "Chandelure",
+            "numero": "#609",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/609.png",
+            "tipos": [
+                "Fantasma",
+                "Fogo"
+            ],
+            "geracao": "5",
+            "altura": "1.0 m",
+            "peso": "34.3 kg",
+            "habilidades": [
+                "Flame Body"
+            ],
+            "descricaoCurta": "Um aterrorizante lustre fantasma que se alimenta da energia vital de qualquer ser vivo.",
+            "descricao": "Absorve os espíritos, queimando-os e deixando apenas o corpo vazio para trás.",
+            "destaque": false
+        },
+        {
+            "id": 658,
+            "nome": "Greninja",
+            "numero": "#658",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+            "tipos": [
+                "Água",
+                "Sombrio"
+            ],
+            "geracao": "6",
+            "altura": "1.5 m",
+            "peso": "40.0 kg",
+            "habilidades": [
+                "Protean"
+            ],
+            "descricaoCurta": "Um ágil ninja aquático que ataca usando estrelas de água bem afiadas.",
+            "descricao": "Cria estrelas ninjas comprimindo água. Elas giram a uma velocidade tão alta que podem cortar metal.",
+            "destaque": false
+        },
+        {
+            "id": 700,
+            "nome": "Sylveon",
+            "numero": "#700",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
+            "tipos": [
+                "Fada"
+            ],
+            "geracao": "6",
+            "altura": "1.0 m",
+            "peso": "23.5 kg",
+            "habilidades": [
+                "Cute Charm"
+            ],
+            "descricaoCurta": "Um elegante fada que usa suas fitas para emitir auras pacificadoras.",
+            "descricao": "Envia uma aura calmante através das antenas em forma de fita para interromper brigas instantaneamente.",
+            "destaque": false
+        },
+        {
+            "id": 778,
+            "nome": "Mimikyu",
+            "numero": "#778",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png",
+            "tipos": [
+                "Fantasma",
+                "Fada"
+            ],
+            "geracao": "7",
+            "altura": "0.2 m",
+            "peso": "0.7 kg",
+            "habilidades": [
+                "Disguise"
+            ],
+            "descricaoCurta": "Uma criatura muito solitária que usa um velho disfarce rasgado de Pikachu.",
+            "descricao": "Ele usa um trapo que imita um Pikachu porque é muito solitário e quer fazer amigos.",
+            "destaque": false
+        },
+        {
+            "id": 722,
+            "nome": "Rowlet",
+            "numero": "#722",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
+            "tipos": [
+                "Planta",
+                "Voador"
+            ],
+            "geracao": "7",
+            "altura": "0.3 m",
+            "peso": "1.5 kg",
+            "habilidades": [
+                "Overgrow"
+            ],
+            "descricaoCurta": "Uma adorável coruja arredondada e que voa de forma muito furtiva.",
+            "descricao": "Voa silenciosamente pelos céus. Chega perto de seu oponente sem ser detectado para atacar.",
+            "destaque": false
+        },
+        {
+            "id": 887,
+            "nome": "Dragapult",
+            "numero": "#887",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/887.png",
+            "tipos": [
+                "Dragão",
+                "Fantasma"
+            ],
+            "geracao": "8",
+            "altura": "3.0 m",
+            "peso": "50.0 kg",
+            "habilidades": [
+                "Infiltrator"
+            ],
+            "descricaoCurta": "Um dragão translúcido que dispara filhotes de seus chifres velozes.",
+            "descricao": "Ele guarda Dreepy nos buracos de seus chifres e os dispara como mísseis durante as batalhas.",
+            "destaque": false
+        },
+        {
+            "id": 823,
+            "nome": "Corviknight",
+            "numero": "#823",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/823.png",
+            "tipos": [
+                "Voador",
+                "Metal"
+            ],
+            "geracao": "8",
+            "altura": "2.2 m",
+            "peso": "75.0 kg",
+            "habilidades": [
+                "Pressure"
+            ],
+            "descricaoCurta": "Um intimidador corvo blindado que reina absoluto nos céus de Galar.",
+            "descricao": "Com seu corpo blindado, ele é temido como o mestre dos céus na região de Galar.",
+            "destaque": false
+        },
+        {
+            "id": 959,
+            "nome": "Tinkaton",
+            "numero": "#959",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/959.png",
+            "tipos": [
+                "Fada",
+                "Metal"
+            ],
+            "geracao": "9",
+            "altura": "0.7 m",
+            "peso": "112.8 kg",
+            "habilidades": [
+                "Mold Breaker"
+            ],
+            "descricaoCurta": "Uma audaz criatura armada com um martelo gigantesco feito de sucata.",
+            "descricao": "Este Pokémon inteligente e ousado balança um martelo de mais de 100 quilos feito inteiramente de sucata.",
+            "destaque": false
+        },
+        {
+            "id": 937,
+            "nome": "Ceruledge",
+            "numero": "#937",
+            "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/937.png",
+            "tipos": [
+                "Fogo",
+                "Fantasma"
+            ],
+            "geracao": "9",
+            "altura": "1.6 m",
+            "peso": "62.0 kg",
+            "habilidades": [
+                "Flash Fire"
+            ],
+            "descricaoCurta": "Um guerreiro espectral com lâminas forjadas em chamas fantasmagóricas.",
+            "descricao": "Suas lâminas ardentes abrigam as almas de espadachins caídos. Um corte deixa feridas que queimam com a energia vital do oponente.",
+            "destaque": true
+        }
+    ],
+    "usuarios": [
+        {
+            "nomeUsuario": "LukasGom3s",
+            "senha": "geane1234",
+            "pokemonsSalvos": [
+                1,
+                2,
+                3,
+                4
+            ],
+            "pokemonsFavoritos": [
+                2,
+                3,
+                4,
+                5
+            ]
+        }
+    ],
+  "geracoes": [
+    {
+      "id": 1,
+      "nome": "Pokémon Red e Green",
+      "imagemCapa": "assets/img/capasGeracoes/capa-gen1.jpg",
+      "descricao": "Introduzida nos jogos originais de Game Boy (junto com Blue e Yellow), inaugurando a franquia na clássica região de Kanto com os primeiros 151 Pokémon."
+    },
+    {
+      "id": 2,
+      "nome": "Pokémon Gold e Silver",
+      "imagemCapa": "assets/img/capasGeracoes/capa-gen2.jpg",
+      "descricao": "Introduzida nos jogos de Game Boy Color (e posteriormente Crystal), expandindo o universo para a região de Johto com 100 novos Pokémon e o sistema de dia e noite."
+    },
+    {
+      "id": 3,
+      "nome": "Pokémon Ruby e Sapphire",
+      "imagemCapa": "assets/img/capasGeracoes/capa-gen3.png",
+      "descricao": "Introduzida no Game Boy Advance (incluindo Emerald), apresentando a região tropical de Hoenn, batalhas em dupla e as naturezas/habilidades dos Pokémon."
+    },
+    {
+      "id": 4,
+      "nome": "Pokémon Diamond e Pearl",
+      "imagemCapa": "assets/img/capasGeracoes/capa-gen4.png",
+      "descricao": "Introduzida no Nintendo DS (e mais tarde Platinum), marcando a chegada à região de Sinnoh e a importante divisão visual entre ataques físicos e especiais."
+    },
+    {
+      "id": 5,
+      "nome": "Pokémon Black e White",
+      "imagemCapa": "assets/img/capasGeracoes/capa-gen5.jpg",
+      "descricao": "Introduzida no Nintendo DS (com continuações diretas em Black 2 e White 2), focada na região de Unova com uma história profunda e uma Pokédex inicial totalmente inédita."
+    },
+    {
+      "id": 6,
+      "nome": "Pokémon X e Y",
+      "imagemCapa": "assets/img/capasGeracoes/capa-gen6.jpg",
+      "descricao": "Introduzida no Nintendo 3DS, trazendo a grande transição para gráficos 3D na região de Kalos, além da adição do tipo Fada e das poderosas Megaevoluções."
+    },
+    {
+      "id": 7,
+      "nome": "Pokémon Sun e Moon",
+      "imagemCapa": "assets/img/capasGeracoes/capa-gen7.jpg",
+      "descricao": "Introduzida no Nintendo 3DS (incluindo as versões Ultra), inovando ao explorar o arquipélago de Alola com os Z-Moves e as primeiras formas regionais."
+    },
+    {
+      "id": 8,
+      "nome": "Pokémon Sword e Shield",
+      "imagemCapa": "assets/img/capasGeracoes/capa-gen8.jpg",
+      "descricao": "Introduzida no Nintendo Switch, levando os jogadores à região de Galar com batalhas em ginásios colossais usando a nova mecânica de Dynamax e Gigantamax."
+    },
+    {
+      "id": 9,
+      "nome": "Pokémon Scarlet e Violet",
+      "imagemCapa": "assets/img/capasGeracoes/capa-gen9.jpg",
+      "descricao": "Introduzida no Nintendo Switch, marcando a transição definitiva para o formato de mundo aberto na região de Paldea e introduzindo o fenômeno da Terastalização."
+    },
+    {
+      "id": 10,
+      "nome": "Pokémon Winds e Waves",
+      "imagemCapa": "assets/img/capasGeracoes/capa-gen10.png",
+      "descricao": "A décima geração anunciada para o futuro da franquia na celebração dos 30 anos, prometendo levar a exploração a um novo nível com novas interações de biomas e o ecossistema subaquático."
+    }
+  ]
+}
