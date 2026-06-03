@@ -17,7 +17,15 @@
             ],
             "descricaoCurta": "Um dócil Pokémon que carrega uma semente de planta em suas costas.",
             "descricao": "Há uma semente de planta em suas costas desde o dia em que o Pokémon nasceu. A semente cresce lentamente.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                45,
+                49,
+                49,
+                65,
+                65,
+                45
+            ]
         },
         {
             "id": 4,
@@ -35,7 +43,15 @@
             ],
             "descricaoCurta": "Um pequeno lagarto de fogo com uma chama quente na ponta da cauda.",
             "descricao": "A chama no final de sua cauda mostra sua força vital. Se ele estiver fraco, a chama também arderá fracamente.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                39,
+                52,
+                43,
+                60,
+                50,
+                65
+            ]
         },
         {
             "id": 7,
@@ -53,7 +69,15 @@
             ],
             "descricaoCurta": "Uma ágil tartaruga aquática que atira jatos de água com precisão.",
             "descricao": "Quando se sente ameaçado, recolhe as pernas para dentro da carapaça e borrifa água pela boca.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                44,
+                48,
+                65,
+                50,
+                64,
+                43
+            ]
         },
         {
             "id": 25,
@@ -71,7 +95,15 @@
             ],
             "descricaoCurta": "Um adorável rato elétrico que sempre acumula energia nas bochechas.",
             "descricao": "Quando vários desses Pokémon se reúnem, sua eletricidade pode acumular e causar tempestades de raios.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                35,
+                55,
+                40,
+                50,
+                50,
+                90
+            ]
         },
         {
             "id": 35,
@@ -89,7 +121,15 @@
             ],
             "descricaoCurta": "Um místico e encantador Pokémon fada que ama dançar sob a lua cheia.",
             "descricao": "Diz-se que a felicidade visitará aqueles que virem uma dança de Clefairy sob a lua cheia.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                70,
+                45,
+                48,
+                60,
+                65,
+                35
+            ]
         },
         {
             "id": 39,
@@ -108,7 +148,15 @@
             ],
             "descricaoCurta": "Um Pokémon em formato de balão muito famoso por suas canções de ninar.",
             "descricao": "Ao balançar seus grandes olhos redondos, ele canta uma melodia misteriosa e reconfortante que faz os inimigos dormirem.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                115,
+                45,
+                20,
+                45,
+                25,
+                20
+            ]
         },
         {
             "id": 52,
@@ -126,7 +174,15 @@
             ],
             "descricaoCurta": "Um astuto gato noturno fascinado por moedas e objetos brilhantes.",
             "descricao": "Adora objetos redondos e brilhantes. Ele vaga pelas ruas à noite procurando por moedas perdidas.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                40,
+                45,
+                35,
+                40,
+                40,
+                90
+            ]
         },
         {
             "id": 54,
@@ -144,7 +200,15 @@
             ],
             "descricaoCurta": "Um pato que desperta grande poder psíquico ao sentir dor de cabeça.",
             "descricao": "Sempre sofre de dores de cabeça. Quando essa dor se intensifica, ele começa a usar poderes psíquicos misteriosos.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                50,
+                52,
+                48,
+                65,
+                50,
+                55
+            ]
         },
         {
             "id": 63,
@@ -162,7 +226,15 @@
             ],
             "descricaoCurta": "Um Pokémon com fortes poderes mentais que dorme 18 horas por dia.",
             "descricao": "Dorme cerca de 18 horas por dia. Mesmo dormindo, ele pode detectar o perigo e se teletransportar para longe.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                25,
+                20,
+                15,
+                105,
+                55,
+                90
+            ]
         },
         {
             "id": 92,
@@ -181,7 +253,15 @@
             ],
             "descricaoCurta": "Uma entidade fantasmagórica formada quase inteiramente por gás venenoso.",
             "descricao": "Seu corpo é feito de gás venenoso. Ele pode envolver um oponente de qualquer tamanho e deixá-lo inconsciente.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                30,
+                35,
+                30,
+                100,
+                35,
+                80
+            ]
         },
         {
             "id": 95,
@@ -200,7 +280,15 @@
             ],
             "descricaoCurta": "Uma colossal serpente terrestre feita de pedras extremamente resistentes.",
             "descricao": "Ao cavar no solo, ele absorve muitos objetos duros. Isso torna seu corpo extremamente resistente.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                35,
+                45,
+                160,
+                30,
+                45,
+                70
+            ]
         },
         {
             "id": 385,
@@ -219,7 +307,15 @@
             ],
             "descricaoCurta": "Um Pokémon Mítico conhecido por conceder os desejos de quem o desperta.",
             "descricao": "Diz-se que Jirachi realiza qualquer desejo que esteja escrito em bilhetes e preso à sua cabeça quando acorda.",
-            "destaque": true
+            "destaque": true,
+            "stats": [
+                100,
+                100,
+                100,
+                100,
+                100,
+                100
+            ]
         },
         {
             "id": 152,
@@ -237,7 +333,15 @@
             ],
             "descricaoCurta": "Um dócil Pokémon que emana uma doce fragrância calmante da sua folha.",
             "descricao": "A folha em sua cabeça emana uma doce fragrância que acalma os nervos de quem a cheira.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                45,
+                49,
+                65,
+                49,
+                65,
+                45
+            ]
         },
         {
             "id": 155,
@@ -255,7 +359,15 @@
             ],
             "descricaoCurta": "Um tímido Pokémon rato de fogo que acende chamas para se proteger.",
             "descricao": "É tímido e sempre se enrola em uma bola. Se for atacado, ele acende as chamas em suas costas para se proteger.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                39,
+                52,
+                43,
+                60,
+                50,
+                65
+            ]
         },
         {
             "id": 158,
@@ -273,7 +385,15 @@
             ],
             "descricaoCurta": "Um enérgico crocodilo aquático com mandíbulas incrivelmente fortes.",
             "descricao": "Apesar de seu corpo pequeno, suas mandíbulas são muito poderosas. Tem o hábito de morder tudo o que vê.",
-            "destaque": true
+            "destaque": true,
+            "stats": [
+                50,
+                65,
+                64,
+                44,
+                48,
+                43
+            ]
         },
         {
             "id": 175,
@@ -291,7 +411,15 @@
             ],
             "descricaoCurta": "Um adorável bebê Pokémon que compartilha energia e felicidade pura.",
             "descricao": "Como sua energia vem da alegria e compaixão dos outros, este Pokémon espalha felicidade.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                35,
+                20,
+                65,
+                40,
+                65,
+                20
+            ]
         },
         {
             "id": 252,
@@ -309,7 +437,15 @@
             ],
             "descricaoCurta": "Um pequeno lagarto ágil e destemido que vive nas florestas densas.",
             "descricao": "Tem pequenos ganchos na sola dos pés que permitem escalar paredes verticais e árvores enormes.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                40,
+                45,
+                35,
+                65,
+                55,
+                70
+            ]
         },
         {
             "id": 255,
@@ -327,7 +463,15 @@
             ],
             "descricaoCurta": "Um pequeno e fofo filhote que guarda uma chama muito quente dentro de si.",
             "descricao": "Um fogo arde dentro de seu corpo. Se você o abraçar, ele será quente como uma bolsa de água quente.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                45,
+                60,
+                40,
+                70,
+                50,
+                45
+            ]
         },
         {
             "id": 258,
@@ -345,7 +489,15 @@
             ],
             "descricaoCurta": "Um simpático anfíbio aquático que usa a barbatana da cabeça como um radar.",
             "descricao": "A barbatana em sua cabeça atua como um radar, permitindo que sinta movimentos na água.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                50,
+                70,
+                50,
+                50,
+                50,
+                40
+            ]
         },
         {
             "id": 282,
@@ -364,7 +516,15 @@
             ],
             "descricaoCurta": "Um leal e poderoso Pokémon capaz de ver o futuro para proteger seu dono.",
             "descricao": "Tem o poder de prever o futuro. Se perceber perigo ao seu treinador, liberará toda sua energia psíquica.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                68,
+                65,
+                65,
+                125,
+                115,
+                80
+            ]
         },
         {
             "id": 448,
@@ -383,7 +543,15 @@
             ],
             "descricaoCurta": "Um orgulhoso lutador com a habilidade de ler a aura de todos os seres.",
             "descricao": "Ao ler as auras de todas as coisas, pode entender os sentimentos e pensamentos dos outros.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                70,
+                110,
+                70,
+                115,
+                70,
+                90
+            ]
         },
         {
             "id": 445,
@@ -402,7 +570,15 @@
             ],
             "descricaoCurta": "Um feroz dragão terrestre que cruza os céus em velocidades sônicas.",
             "descricao": "Voa a velocidades sônicas. Quando está em pleno ar, suas asas afiadas podem cortar o vento.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                108,
+                130,
+                95,
+                80,
+                85,
+                102
+            ]
         },
         {
             "id": 571,
@@ -420,7 +596,15 @@
             ],
             "descricaoCurta": "Um mestre das ilusões que confunde seus inimigos para proteger sua matilha.",
             "descricao": "Protege a matilha enganando seus oponentes com ilusões que são indistinguíveis da realidade.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                60,
+                105,
+                60,
+                120,
+                60,
+                105
+            ]
         },
         {
             "id": 609,
@@ -439,7 +623,15 @@
             ],
             "descricaoCurta": "Um aterrorizante lustre fantasma que se alimenta da energia vital de qualquer ser vivo.",
             "descricao": "Absorve os espíritos, queimando-os e deixando apenas o corpo vazio para trás.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                60,
+                55,
+                90,
+                145,
+                90,
+                80
+            ]
         },
         {
             "id": 658,
@@ -458,7 +650,15 @@
             ],
             "descricaoCurta": "Um ágil ninja aquático que ataca usando estrelas de água bem afiadas.",
             "descricao": "Cria estrelas ninjas comprimindo água. Elas giram a uma velocidade tão alta que podem cortar metal.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                72,
+                95,
+                67,
+                103,
+                71,
+                122
+            ]
         },
         {
             "id": 700,
@@ -476,7 +676,15 @@
             ],
             "descricaoCurta": "Um elegante fada que usa suas fitas para emitir auras pacificadoras.",
             "descricao": "Envia uma aura calmante através das antenas em forma de fita para interromper brigas instantaneamente.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                95,
+                65,
+                65,
+                110,
+                130,
+                60
+            ]
         },
         {
             "id": 778,
@@ -495,7 +703,15 @@
             ],
             "descricaoCurta": "Uma criatura muito solitária que usa um velho disfarce rasgado de Pikachu.",
             "descricao": "Ele usa um trapo que imita um Pikachu porque é muito solitário e quer fazer amigos.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                55,
+                90,
+                80,
+                50,
+                105,
+                96
+            ]
         },
         {
             "id": 722,
@@ -514,7 +730,15 @@
             ],
             "descricaoCurta": "Uma adorável coruja arredondada e que voa de forma muito furtiva.",
             "descricao": "Voa silenciosamente pelos céus. Chega perto de seu oponente sem ser detectado para atacar.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                68,
+                55,
+                55,
+                50,
+                50,
+                42
+            ]
         },
         {
             "id": 887,
@@ -533,7 +757,15 @@
             ],
             "descricaoCurta": "Um dragão translúcido que dispara filhotes de seus chifres velozes.",
             "descricao": "Ele guarda Dreepy nos buracos de seus chifres e os dispara como mísseis durante as batalhas.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                88,
+                120,
+                75,
+                100,
+                75,
+                142
+            ]
         },
         {
             "id": 823,
@@ -552,7 +784,15 @@
             ],
             "descricaoCurta": "Um intimidador corvo blindado que reina absoluto nos céus de Galar.",
             "descricao": "Com seu corpo blindado, ele é temido como o mestre dos céus na região de Galar.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                98,
+                87,
+                105,
+                53,
+                85,
+                67
+            ]
         },
         {
             "id": 959,
@@ -571,7 +811,15 @@
             ],
             "descricaoCurta": "Uma audaz criatura armada com um martelo gigantesco feito de sucata.",
             "descricao": "Este Pokémon inteligente e ousado balança um martelo de mais de 100 quilos feito inteiramente de sucata.",
-            "destaque": false
+            "destaque": false,
+            "stats": [
+                85,
+                75,
+                77,
+                70,
+                105,
+                94
+            ]
         },
         {
             "id": 937,
@@ -590,7 +838,15 @@
             ],
             "descricaoCurta": "Um guerreiro espectral com lâminas forjadas em chamas fantasmagóricas.",
             "descricao": "Suas lâminas ardentes abrigam as almas de espadachins caídos. Um corte deixa feridas que queimam com a energia vital do oponente.",
-            "destaque": true
+            "destaque": true,
+            "stats": [
+                75,
+                125,
+                80,
+                60,
+                100,
+                85
+            ]
         }
     ],
     "usuarios": [
@@ -611,66 +867,66 @@
             ]
         }
     ],
-  "geracoes": [
-    {
-      "id": 1,
-      "nome": "Pokémon Red e Green",
-      "imagemCapa": "assets/img/capasGeracoes/capa-gen1.jpg",
-      "descricao": "Introduzida nos jogos originais de Game Boy (junto com Blue e Yellow), inaugurando a franquia na clássica região de Kanto com os primeiros 151 Pokémon."
-    },
-    {
-      "id": 2,
-      "nome": "Pokémon Gold e Silver",
-      "imagemCapa": "assets/img/capasGeracoes/capa-gen2.jpg",
-      "descricao": "Introduzida nos jogos de Game Boy Color (e posteriormente Crystal), expandindo o universo para a região de Johto com 100 novos Pokémon e o sistema de dia e noite."
-    },
-    {
-      "id": 3,
-      "nome": "Pokémon Ruby e Sapphire",
-      "imagemCapa": "assets/img/capasGeracoes/capa-gen3.png",
-      "descricao": "Introduzida no Game Boy Advance (incluindo Emerald), apresentando a região tropical de Hoenn, batalhas em dupla e as naturezas/habilidades dos Pokémon."
-    },
-    {
-      "id": 4,
-      "nome": "Pokémon Diamond e Pearl",
-      "imagemCapa": "assets/img/capasGeracoes/capa-gen4.png",
-      "descricao": "Introduzida no Nintendo DS (e mais tarde Platinum), marcando a chegada à região de Sinnoh e a importante divisão visual entre ataques físicos e especiais."
-    },
-    {
-      "id": 5,
-      "nome": "Pokémon Black e White",
-      "imagemCapa": "assets/img/capasGeracoes/capa-gen5.jpg",
-      "descricao": "Introduzida no Nintendo DS (com continuações diretas em Black 2 e White 2), focada na região de Unova com uma história profunda e uma Pokédex inicial totalmente inédita."
-    },
-    {
-      "id": 6,
-      "nome": "Pokémon X e Y",
-      "imagemCapa": "assets/img/capasGeracoes/capa-gen6.jpg",
-      "descricao": "Introduzida no Nintendo 3DS, trazendo a grande transição para gráficos 3D na região de Kalos, além da adição do tipo Fada e das poderosas Megaevoluções."
-    },
-    {
-      "id": 7,
-      "nome": "Pokémon Sun e Moon",
-      "imagemCapa": "assets/img/capasGeracoes/capa-gen7.jpg",
-      "descricao": "Introduzida no Nintendo 3DS (incluindo as versões Ultra), inovando ao explorar o arquipélago de Alola com os Z-Moves e as primeiras formas regionais."
-    },
-    {
-      "id": 8,
-      "nome": "Pokémon Sword e Shield",
-      "imagemCapa": "assets/img/capasGeracoes/capa-gen8.jpg",
-      "descricao": "Introduzida no Nintendo Switch, levando os jogadores à região de Galar com batalhas em ginásios colossais usando a nova mecânica de Dynamax e Gigantamax."
-    },
-    {
-      "id": 9,
-      "nome": "Pokémon Scarlet e Violet",
-      "imagemCapa": "assets/img/capasGeracoes/capa-gen9.jpg",
-      "descricao": "Introduzida no Nintendo Switch, marcando a transição definitiva para o formato de mundo aberto na região de Paldea e introduzindo o fenômeno da Terastalização."
-    },
-    {
-      "id": 10,
-      "nome": "Pokémon Winds e Waves",
-      "imagemCapa": "assets/img/capasGeracoes/capa-gen10.png",
-      "descricao": "A décima geração anunciada para o futuro da franquia na celebração dos 30 anos, prometendo levar a exploração a um novo nível com novas interações de biomas e o ecossistema subaquático."
-    }
-  ]
+    "geracoes": [
+        {
+            "id": 1,
+            "nome": "Pokémon Red e Green",
+            "imagemCapa": "assets/img/capasGeracoes/capa-gen1.jpg",
+            "descricao": "Introduzida nos jogos originais de Game Boy (junto com Blue e Yellow), inaugurando a franquia na clássica região de Kanto com os primeiros 151 Pokémon."
+        },
+        {
+            "id": 2,
+            "nome": "Pokémon Gold e Silver",
+            "imagemCapa": "assets/img/capasGeracoes/capa-gen2.jpg",
+            "descricao": "Introduzida nos jogos de Game Boy Color (e posteriormente Crystal), expandindo o universo para a região de Johto com 100 novos Pokémon e o sistema de dia e noite."
+        },
+        {
+            "id": 3,
+            "nome": "Pokémon Ruby e Sapphire",
+            "imagemCapa": "assets/img/capasGeracoes/capa-gen3.png",
+            "descricao": "Introduzida no Game Boy Advance (incluindo Emerald), apresentando a região tropical de Hoenn, batalhas em dupla e as naturezas/habilidades dos Pokémon."
+        },
+        {
+            "id": 4,
+            "nome": "Pokémon Diamond e Pearl",
+            "imagemCapa": "assets/img/capasGeracoes/capa-gen4.png",
+            "descricao": "Introduzida no Nintendo DS (e mais tarde Platinum), marcando a chegada à região de Sinnoh e a importante divisão visual entre ataques físicos e especiais."
+        },
+        {
+            "id": 5,
+            "nome": "Pokémon Black e White",
+            "imagemCapa": "assets/img/capasGeracoes/capa-gen5.jpg",
+            "descricao": "Introduzida no Nintendo DS (com continuações diretas em Black 2 e White 2), focada na região de Unova com uma história profunda e uma Pokédex inicial totalmente inédita."
+        },
+        {
+            "id": 6,
+            "nome": "Pokémon X e Y",
+            "imagemCapa": "assets/img/capasGeracoes/capa-gen6.jpg",
+            "descricao": "Introduzida no Nintendo 3DS, trazendo a grande transição para gráficos 3D na região de Kalos, além da adição do tipo Fada e das poderosas Megaevoluções."
+        },
+        {
+            "id": 7,
+            "nome": "Pokémon Sun e Moon",
+            "imagemCapa": "assets/img/capasGeracoes/capa-gen7.jpg",
+            "descricao": "Introduzida no Nintendo 3DS (incluindo as versões Ultra), inovando ao explorar o arquipélago de Alola com os Z-Moves e as primeiras formas regionais."
+        },
+        {
+            "id": 8,
+            "nome": "Pokémon Sword e Shield",
+            "imagemCapa": "assets/img/capasGeracoes/capa-gen8.jpg",
+            "descricao": "Introduzida no Nintendo Switch, levando os jogadores à região de Galar com batalhas em ginásios colossais usando a nova mecânica de Dynamax e Gigantamax."
+        },
+        {
+            "id": 9,
+            "nome": "Pokémon Scarlet e Violet",
+            "imagemCapa": "assets/img/capasGeracoes/capa-gen9.jpg",
+            "descricao": "Introduzida no Nintendo Switch, marcando a transição definitiva para o formato de mundo aberto na região de Paldea e introduzindo o fenômeno da Terastalização."
+        },
+        {
+            "id": 10,
+            "nome": "Pokémon Winds e Waves",
+            "imagemCapa": "assets/img/capasGeracoes/capa-gen10.png",
+            "descricao": "A décima geração anunciada para o futuro da franquia na celebração dos 30 anos, prometendo levar a exploração a um novo nível com novas interações de biomas e o ecossistema subaquático."
+        }
+    ]
 }
