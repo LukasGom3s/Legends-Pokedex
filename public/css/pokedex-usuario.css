@@ -1,0 +1,89 @@
+.info-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 3%;
+}
+
+.card-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: solid #f7d02c 0.5rem;
+    background-color: transparent;
+    color: white;
+    text-align: center;
+    border-radius: 40px;
+}
+
+.progress {
+    margin: 2% 2% 2% 2%;
+    background-color: #30363d;
+    height: 1.5rem;
+}
+
+.progress-bar {
+    background-color: #b71c1c;
+}
+
+.dropdown-toggle {
+    border: #b71c1c;
+    font-size: 1.3rem;
+}
+
+.btn-selecionar-box {
+    color: white;
+    background-color: #11131A;
+    border: 2px solid #30363D;
+    border-radius: 30px;
+    padding: 12px 50px;
+    font-size: 1.25rem;
+    transition: all 0.3s ease;
+}
+
+.btn-selecionar-box:hover {
+    background-color: #30363D;
+    border-color: #30363D;
+    color: white;
+}
+
+.btn-crud-box {
+    color:white;
+    background-color: #B71C1C;
+    border-radius: 30px;
+    padding: 12px 35px;
+    font-size: 1.35rem;
+    transition: all 0.3s ease;
+}
+
+.btn-crud-box:hover{
+    background-color: #C94B4B;
+    transform: scale(1.05);
+    color: white;
+}
+
+.boxes{
+    width: 100%;
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btn-crud-box-popup{
+    color:white;
+    background-color: #B71C1C;
+    border-radius: 30px;
+    padding: 1rem 1rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-crud-box-popup:hover{
+    background-color: #C94B4B;
+    transform: scale(1.05);
+    color: white;
+}

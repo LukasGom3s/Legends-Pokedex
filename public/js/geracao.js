@@ -1,4 +1,14 @@
 let listaGlobalDePokemons = [];
+let usuario;
+function checarLogin() {
+    const usuarioSessao = sessionStorage.getItem("usuario");
+    if (usuarioSessao) {
+        usuario = JSON.parse(usuarioSessao)
+        return true;
+    } else {
+        return false;
+    }
+}
 async function fetchPokemons() {
     try {
         const resposta = await fetch('http://localhost:3000/pokemons');
@@ -12,6 +22,7 @@ async function fetchPokemons() {
 
 document.addEventListener('DOMContentLoaded', init);
 async function init() {
+    checarLogin();
     const parametros = new URLSearchParams(window.location.search);
     const geracao = parametros.get('id');
     listaGlobalDePokemons = await fetchPokemons();
@@ -58,6 +69,8 @@ function createCard(pokemon) {
         let classe = tipo.normalize('NFD').replace(/[\u0300-\u036f]/g, "").toLowerCase();
         badgesTipos += `<span class="badge-tipo ${classe}">${tipo}</span>`;
     });
+    const nomeLimpo = pokemon.nome.replace(/'/g, "\\'");
+    const isFavorito = usuario && usuario.pokemonsFavoritos ? usuario.pokemonsFavoritos.some(favorito => Number(favorito) === Number(pokemon.id)) : false;
     const card = `
             <div class="col">
                 <div class="card-pokemon-lista d-flex flex-column align-items-center">
@@ -75,8 +88,8 @@ function createCard(pokemon) {
                     </div>
                     <p class="descricao-card">${pokemon.descricaoCurta}</p>
                     <div class="d-flex justify-content-around w-100 mt-1">
-                        <button class="btn-icon-custom btn-favoritar">★</button>
-                        <button class="btn-icon-custom btn-adicionar">+</button>
+                        <button id="p${pokemon.id}" class="btn-icon-custom ${isFavorito ? "btn-desfavoritar" : "btn-favoritar"}" onclick="atualizarFavorito(${pokemon.id});">★</button>
+                        <button class="btn-icon-custom btn-adicionar" onclick="mostrarPopupAdicionar(${pokemon.id},'${nomeLimpo}')">+</button>
                     </div>
                 </div>
             </div>
@@ -152,4 +165,130 @@ function pesquisaMobile() {
         aviso.classList.add("d-none");
     }
     renderizarCards(listaPokemons);
+}
+
+async function atualizarFavorito(id) {
+    if (!usuario) {
+        mostrarPopupLogin("Você precisa estar logado para favoritar um Pokémon.");
+        return;
+    }
+    const btnFavorito = document.getElementById(`p${id}`);
+    if (usuario.pokemonsFavoritos.includes(id)) {
+        const indice = usuario.pokemonsFavoritos.indexOf(id);
+        usuario.pokemonsFavoritos.splice(indice, 1);
+        btnFavorito.classList.remove("btn-desfavoritar");
+        btnFavorito.classList.add("btn-favoritar");
+    } else {
+        usuario.pokemonsFavoritos.push(id);
+        btnFavorito.classList.add("btn-desfavoritar");
+        btnFavorito.classList.remove("btn-favoritar");
+    }
+    sessionStorage.setItem("usuario", JSON.stringify(usuario));
+
+    try {
+        await fetch(`http://localhost:3000/usuarios/${usuario.id}`, {
+            method: 'PATCH',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ pokemonsFavoritos: usuario.pokemonsFavoritos })
+        });
+    } catch (erro) {
+        console.error('Erro ao atualizar favorito no servidor:', erro);
+    }
+};
+
+function mostrarPopupAdicionar(idPokemon, nomePokemon) {
+    if (document.getElementById("popup-add-box")) {
+        document.getElementById("popup-add-box").remove();
+    }
+
+    let optionsBoxes = '<option value="" disabled selected>Escolha uma box...</option>';
+    usuario.boxesJogos.forEach(box => {
+        optionsBoxes += `<option value="${box.id}">${box.nome}</option>`;
+    });
+
+    const popup = document.createElement("div");
+    popup.id = "popup-add-box";
+    popup.className = "d-flex justify-content-center align-items-center";
+    popup.style.position = "fixed";
+    popup.style.top = "0";
+    popup.style.left = "0";
+    popup.style.width = "100vw";
+    popup.style.height = "100vh";
+    popup.style.backgroundColor = "rgba(0, 0, 0, 0.7)";
+    popup.style.zIndex = "9999";
+    popup.style.padding = "1rem";
+
+    popup.innerHTML = `
+        <div class="bg-dark text-white p-5 rounded-4 text-center shadow-lg" style="max-width: 450px; width: 90%; border: 1px solid #333;">
+            <p class="mb-4 fs-5 fw-bold">Adicionar ${nomePokemon} a uma Box</p>
+            <div class="mb-3 text-start">
+                <label class="form-label text-white opacity-75">Selecione a Box:</label>
+                <select class="form-select shadow-none" id="select-box-add">
+                    ${optionsBoxes}
+                </select>
+                <div id="msg-erro-add" class="text-danger mt-2 d-none fw-medium" style="font-size: 0.9rem;"></div>
+                <div id="msg-sucesso-add" class="text-success mt-2 d-none fw-medium" style="font-size: 0.9rem;"></div>
+            </div>
+            <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-4">
+                <button type="button" class="btn btn-selecionar-box fw-bold px-4 py-2" onclick="document.getElementById('popup-add-box').remove()">Cancelar</button>
+                <button type="button" class="btn btn-crud-box fw-bold px-4 py-2" style="background-color: #b71c1c;" onclick="salvarPokemonNaBox(${idPokemon})">Adicionar</button>
+            </div>
+        </div>
+    `;
+
+    document.body.appendChild(popup);
+    document.getElementById("select-box-add").addEventListener("change", () => {
+        document.getElementById("msg-erro-add").classList.add("d-none");
+        document.getElementById("msg-sucesso-add").classList.add("d-none");
+    });
+}
+
+async function salvarPokemonNaBox(idPokemon) {
+    const selectBox = document.getElementById("select-box-add");
+    const idBoxSelecionada = selectBox.value;
+    const msgErro = document.getElementById("msg-erro-add");
+    const msgSucesso = document.getElementById("msg-sucesso-add");
+
+    if (!idBoxSelecionada) {
+        msgErro.innerText = "Por favor, selecione uma box primeiro.";
+        msgErro.classList.remove("d-none");
+        return;
+    }
+    const indexBox = usuario.boxesJogos.findIndex(b => b.id === idBoxSelecionada);
+    if (indexBox === -1) return;
+
+    let box = usuario.boxesJogos[indexBox];
+    
+    if (!box.pokemons) {
+        box.pokemons = box.pokemonsCapturados ? box.pokemonsCapturados : [];
+    }
+
+    const jaExiste = box.pokemons.some(pId => Number(pId) === Number(idPokemon));
+
+    if (jaExiste) {
+        msgSucesso.classList.add("d-none");
+        msgErro.innerText = "Atenção: Este Pokémon já está nessa Box!";
+        msgErro.classList.remove("d-none");
+        return;
+    }
+    box.pokemons.push(Number(idPokemon));
+    sessionStorage.setItem("usuario", JSON.stringify(usuario));
+    try {
+        await fetch(`http://localhost:3000/usuarios/${usuario.id}`, {
+            method: 'PATCH',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ boxesJogos: usuario.boxesJogos })
+        });
+        const popup = document.getElementById("popup-add-box");
+        if (popup) popup.remove();
+
+
+    } catch (erro) {
+        console.error('Erro ao adicionar pokemon na box:', erro);
+        msgSucesso.classList.add("d-none");
+        msgErro.innerText = "Erro ao conectar com o banco de dados.";
+        msgErro.classList.remove("d-none");
+    }
 }

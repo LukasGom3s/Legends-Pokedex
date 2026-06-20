@@ -1,0 +1,13 @@
+# Pastas do Mac/Windows 
+.DS_Store
+Thumbs.db
+
+# Dependências do Node.js
+node_modules/
+
+# Arquivos de variáveis de ambiente (onde ficam senhas/chaves secretas)
+.env
+
+# Logs de erro do NPM
+npm-debug.log*
+yarn-error.log*
