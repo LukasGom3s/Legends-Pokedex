@@ -6,8 +6,6 @@
 
 > Uma Pokédex web interativa para explorar Pokémon, consultar suas características e montar uma coleção pessoal.
 
-<!-- Imagem sugerida: captura da página inicial (`public/index.html`) mostrando a busca e os cards de Pokémon. -->
-
 ## Status do Projeto
 
 ![Status](https://img.shields.io/badge/status-conclu%C3%ADdo-brightgreen)
@@ -33,7 +31,7 @@ Projeto acadêmico desenvolvido para a disciplina de Desenvolvimento de Interfac
 
 ## Sobre o Projeto
 
-O Legends Pokedex é uma aplicação web que permite consultar informações de Pokémon de diferentes gerações em uma interface visual. O usuário pode pesquisar Pokémon, visualizar detalhes, filtrar por geração, analisar dados em gráficos e criar uma Pokédex pessoal com os Pokémon favoritos.
+O Legends Pokedex é uma aplicação web que permite consultar informações de Pokémon de diferentes gerações em uma interface visual. O usuário pode pesquisar Pokémon, visualizar detalhes, filtrar por geração, analisar dados em gráficos e organizar uma Pokédex pessoal com favoritos e boxes personalizadas.
 
 O projeto utiliza HTML, CSS e JavaScript no front-end e um arquivo JSON servido pelo `json-server` como banco de dados simulado. O armazenamento de sessão é feito no navegador para manter o usuário autenticado durante a navegação.
 
@@ -46,8 +44,10 @@ O projeto utiliza HTML, CSS e JavaScript no front-end e um arquivo JSON servido 
 - Cadastro e login de usuários.
 - Controle de sessão usando `sessionStorage`.
 - Favoritar e desfavoritar Pokémon.
-- Pokédex pessoal com visualização dos favoritos.
-- Modo de jogo para interagir com a coleção do usuário.
+- Pokédex pessoal com visualização dos Pokémon favoritos.
+- Criação de boxes personalizadas com nome, cor e descrição.
+- Edição e remoção de boxes criadas pelo usuário.
+- Seleção de uma box para organizar e adicionar Pokémon.
 - Página de análise de dados com gráficos.
 - Layout responsivo para desktop e dispositivos móveis.
 
@@ -105,18 +105,16 @@ flowchart LR
 No terminal, acesse a pasta raiz do projeto e instale as dependências:
 
 ```powershell
-cd "c:\Users\lucas\Documents\PUC\Legends Pokedex"
-npm.cmd install
+cd caminho/para/legends-pokedex
+npm install
 ```
-
-> No PowerShell do Windows, `npm.cmd` evita o bloqueio de execução do arquivo `npm.ps1`. No Prompt de Comando (`cmd`), também é possível usar `npm install` normalmente.
 
 ### Inicialização
 
 Inicie o servidor local:
 
 ```powershell
-npm.cmd start
+npm start
 ```
 
 Acesse a aplicação em:
@@ -142,7 +140,7 @@ Para encerrar, volte ao terminal onde o servidor está executando e pressione `C
 │   ├── geracao.html                    # Listagem filtrada por geração
 │   ├── pokemon-detalhes.html           # Detalhes de um Pokémon
 │   ├── pokedex-usuario.html             # Pokédex pessoal
-│   ├── pokedex-usuario-jogo.html        # Modo de jogo da Pokédex
+│   ├── pokedex-usuario-jogo.html        # Gerenciamento de boxes e organização da Pokédex
 │   ├── analise-dados.html               # Gráficos e análise dos dados
 │   ├── assets/img/                      # Logo, ícones e imagens locais
 │   ├── css/                             # Folhas de estilo
@@ -152,54 +150,55 @@ Para encerrar, volte ao terminal onde o servidor está executando e pressione `C
 │       └── cadastro/                    # Tela e lógica de cadastro
 ├── package.json                         # Scripts e dependências
 ├── package-lock.json                    # Versões instaladas
+├── docs/imagens/                        # Capturas de tela da documentação
 └── README.md                            # Documentação do projeto
 ```
 
 ## Demonstração
 
-As imagens abaixo devem ser substituídas por capturas reais do sistema. Os comentários indicam exatamente qual parte do projeto deve ser fotografada.
+As capturas abaixo apresentam as principais telas e funcionalidades do sistema.
 
 ### Página inicial
 
-<!-- Imagem sugerida: captura de `public/index.html`, incluindo o cabeçalho, campo de pesquisa, destaque e cards de Pokémon. -->
+<img src="./docs/imagens/CapturaPaginaInicial1.png" alt="Página inicial e apresentação" width="900">
 
-`[Inserir aqui a captura da página inicial - public/index.html]`
+<img src="./docs/imagens/CapturaPaginaInicial2.png" alt="Pokémon mais populares" width="900">
+
+<img src="./docs/imagens/CapturaPaginaInicial3.png" alt="Lista de todos os Pokémon" width="900">
 
 ### Login e cadastro
 
-<!-- Imagem sugerida: captura de `public/modulos/login/login.html` com o formulário de login. -->
+<img src="./docs/imagens/CapturaPaginaLogin.png" alt="Tela de login" width="500">
 
-`[Inserir aqui a captura da tela de login - public/modulos/login/login.html]`
-
-<!-- Imagem sugerida: captura de `public/modulos/cadastro/cadastro.html` com o formulário de cadastro. -->
-
-`[Inserir aqui a captura da tela de cadastro - public/modulos/cadastro/cadastro.html]`
+<img src="./docs/imagens/CapturaPaginaCadastro.png" alt="Tela de cadastro" width="500">
 
 ### Gerações e detalhes
 
-<!-- Imagem sugerida: captura de `public/geracao.html?id=1` mostrando o banner e a lista da primeira geração. -->
+<img src="./docs/imagens/CapturaPaginaGeracao.png" alt="Lista de Pokémon por geração" width="900">
 
-`[Inserir aqui a captura da lista de uma geração - public/geracao.html]`
+<img src="./docs/imagens/CapturaPaginaDadosPokemon.png" alt="Dados detalhados de um Pokémon" width="900">
 
-<!-- Imagem sugerida: captura de `public/pokemon-detalhes.html?id=1` exibindo os dados completos do Bulbasaur. -->
+### Pokédex pessoal e boxes personalizadas
 
-`[Inserir aqui a captura da página de detalhes - public/pokemon-detalhes.html]`
+<img src="./docs/imagens/CapturaPaginaBoxFavoritos.png" alt="Pokédex pessoal com Pokémon favoritos" width="900">
 
-### Pokédex pessoal e modo de jogo
+Na área de boxes, o usuário pode criar uma box informando seu nome, descrição e cor.
 
-<!-- Imagem sugerida: captura de `public/pokedex-usuario.html` com os Pokémon favoritados pelo usuário. -->
+<img src="./docs/imagens/CapturaPaginaCriarBox.png" alt="Criação de uma nova box" width="500">
 
-`[Inserir aqui a captura da Pokédex pessoal - public/pokedex-usuario.html]`
+Também é possível selecionar uma box existente para alterar seus dados ou removê-la.
 
-<!-- Imagem sugerida: captura de `public/pokedex-usuario-jogo.html` mostrando a interação do modo de jogo. -->
+<img src="./docs/imagens/CapturaPaginaEditarBox.png" alt="Edição ou remoção de uma box" width="500">
 
-`[Inserir aqui a captura do modo de jogo - public/pokedex-usuario-jogo.html]`
+Depois de criar as boxes, o usuário pode escolher uma delas ao adicionar um Pokémon à sua organização pessoal.
+
+<img src="./docs/imagens/CapturaPaginaSelecionarBoxAdicionarPokemon.png" alt="Seleção de uma box para adicionar Pokémon" width="700">
 
 ### Análise de dados
 
-<!-- Imagem sugerida: captura de `public/analise-dados.html` com os gráficos gerados pelo sistema. -->
+<img src="./docs/imagens/CapturaPaginaAnaliseDeDados1.png" alt="Quantidade de Pokémon por tipo" width="900">
 
-`[Inserir aqui a captura da análise de dados - public/analise-dados.html]`
+<img src="./docs/imagens/CapturaPaginaAnaliseDeDados2.png" alt="Status de um Pokémon" width="900">
 
 ## Limitações Conhecidas
 
@@ -208,7 +207,6 @@ As imagens abaixo devem ser substituídas por capturas reais do sistema. Os come
 - A sessão depende do `sessionStorage` do navegador e é encerrada quando os dados da sessão são removidos.
 - Os sprites dos Pokémon dependem de acesso à internet para serem carregados.
 - Não há autenticação segura, autorização no servidor ou banco de dados real.
-- As imagens de demonstração precisam ser adicionadas manualmente ao README ou a uma pasta de documentação.
 
 ## Documentações e Referências
 
