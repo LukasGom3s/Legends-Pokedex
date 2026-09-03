@@ -1,12 +1,16 @@
 # Legends Pokedex
 
+<p align="center">
+    <img src="./public/assets/img/Logo.png" alt="Logo do Legends Pokedex" width="220">
+</p>
+
 > Uma Pokédex web interativa para explorar Pokémon, consultar suas características e montar uma coleção pessoal.
 
 <!-- Imagem sugerida: captura da página inicial (`public/index.html`) mostrando a busca e os cards de Pokémon. -->
 
 ## Status do Projeto
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
+![Status](https://img.shields.io/badge/status-conclu%C3%ADdo-brightgreen)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-f7df1e?logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.3-7952b3?logo=bootstrap&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-LTS-339933?logo=node.js&logoColor=white)
@@ -22,8 +26,6 @@ Projeto acadêmico desenvolvido para a disciplina de Desenvolvimento de Interfac
 - [Instalação e Execução](#instalação-e-execução)
 - [Estrutura de Pastas](#estrutura-de-pastas)
 - [Demonstração](#demonstração)
-- [Dados e API](#dados-e-api)
-- [Testes](#testes)
 - [Limitações Conhecidas](#limitações-conhecidas)
 - [Documentações e Referências](#documentações-e-referências)
 - [Autor](#autor)
@@ -198,35 +200,6 @@ As imagens abaixo devem ser substituídas por capturas reais do sistema. Os come
 <!-- Imagem sugerida: captura de `public/analise-dados.html` com os gráficos gerados pelo sistema. -->
 
 `[Inserir aqui a captura da análise de dados - public/analise-dados.html]`
-
-## Dados e API
-
-O `json-server` transforma as coleções do arquivo `db/db.json` nos seguintes endpoints:
-
-| Endpoint | Uso |
-| :--- | :--- |
-| `GET /pokemons` | Lista Pokémon e permite filtros no front-end |
-| `GET /pokemons/:id` | Retorna os detalhes de um Pokémon |
-| `GET /geracoes/:id` | Retorna os dados de uma geração |
-| `GET /usuarios` | Consulta usuários para login e validação de cadastro |
-| `POST /usuarios` | Cadastra um novo usuário |
-| `PATCH /usuarios/:id` | Atualiza favoritos e dados da Pokédex |
-
-Exemplo de consulta:
-
-```powershell
-Invoke-RestMethod http://localhost:3000/pokemons
-```
-
-## Testes
-
-O projeto ainda não possui testes automatizados. O script presente no `package.json` é apenas um placeholder:
-
-```powershell
-npm.cmd test
-```
-
-A validação atual deve ser feita manualmente no navegador, verificando login, cadastro, pesquisa, filtros, detalhes, favoritos, modo de jogo e gráficos.
 
 ## Limitações Conhecidas
 
